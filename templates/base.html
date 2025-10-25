@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index</title>
+    <style>
+      nav ul {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        gap: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li><a href="{% url 'home' %}">home</a></li>
+        <li><a href="{% url 'faculty' %}">facultyPage</a></li>
+        <li><a href="{% url 'dept' %}">deptPage</a></li>
+        <li><a href="{% url 'sub' %}">subPage</a></li>
+        <li><a href="{% url 'std' %}">stdPage</a></li>
+      </ul>
+    </nav>
+    {% block body %} {% endblock body %}
+  </body>
+</html>
